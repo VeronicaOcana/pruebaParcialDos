@@ -1,0 +1,21 @@
+<h2>Conferencias</h2>
+<a routerLink="/conferencia/crear">Nueva conferencia</a>
+<table>
+  <tr>
+    <th>Nombre</th>
+    <th>Fecha</th>
+    <th>Ubicacion</th>
+    <th>Desripcion</th>
+    <th>Acciones</th>
+  </tr>
+  <tr *ngFor="let m of conferencias">
+    <td>{{ m.nombre }}</td>
+    <td>{{ m.fecha}}</td>
+    <td>{{ m.ubicacion }}</td>
+    <td>{{ m.decripcion }}</td>
+    <td>
+      <button (click)="editar(m.conferencia_Id)">Editar</button>
+      <button (click)="eliminar(m.conferencia_Id)">Eliminar</button>
+    </td>
+  </tr>
+</table>

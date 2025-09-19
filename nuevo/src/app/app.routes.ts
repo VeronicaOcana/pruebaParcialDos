@@ -18,4 +18,12 @@ export const routes: Routes = [
     path: 'repo',
     component: ReportesComponent,
   },
+  {
+    path: 'asistentes',
+    loadChildren: () => import('./Views/asistente.component/asistente.routes').then(m => m.AsistentesRoutes)
+  },
+  {
+    path: 'conferencias',
+    loadChildren: () => import('./Views/conferencia.component/conferencia.routes').then(m => m.ConferenciaRoutes)
+  },
 ];

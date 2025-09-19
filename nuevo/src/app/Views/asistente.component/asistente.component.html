@@ -1,0 +1,21 @@
+<h2>Asistentes</h2>
+<a routerLink="/asistentes/crear">Nuevo asistente</a>
+<table>
+  <tr>
+    <th>Nombre</th>
+    <th>Apellido</th>
+    <th>Email</th>
+    <th>Telefono</th>
+    <th>Acciones</th>
+  </tr>
+  <tr *ngFor="let m of asistentes">
+    <td>{{ m.nombre }}</td>
+    <td>{{ m.apellido }}</td>
+    <td>{{ m.email }}</td>
+    <td>{{ m.telefono }}</td>
+    <td>
+      <button (click)="editar(m.asistente_Id)">Editar</button>
+      <button (click)="eliminar(m.asistente_Id)">Eliminar</button>
+    </td>
+  </tr>
+</table>

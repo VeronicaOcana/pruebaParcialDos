@@ -1,0 +1,8 @@
+<h2>Crear Asistente</h2>
+<form (ngSubmit)="guardar()">
+  <input [(ngModel)]="asistente.nombre" name="nombre" placeholder="Nombre" required>
+  <input [(ngModel)]="asistente.apellido" name="apellido" placeholder="Apellido" required>
+  <input [(ngModel)]="asistente.email" name="email" placeholder="Email" required>
+  <input [(ngModel)]="asistente.telefono" name="telefono" placeholder="Telefono" required>
+  <button type="submit">Guardar</button>
+</form>
