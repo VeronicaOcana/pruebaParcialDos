@@ -1,0 +1,8 @@
+<h2>Editar Asistente</h2>
+<form (ngSubmit)="actualizar()">
+    <input [(ngModel)]="conferencia.nombre" name="nombre" placeholder="Nombre" required>
+  <input [(ngModel)]="fechaString" name="fecha" type="date" required>
+  <input [(ngModel)]="conferencia.ubicacion" name="ubicacion" placeholder="Ubicacion" required>
+  <input [(ngModel)]="conferencia.dscripcion" name="dscripcion" placeholder="Descripción" required>
+  <button type="submit">Actualizar</button>
+</form>

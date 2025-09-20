@@ -31,6 +31,6 @@ export class ConferenciaComponent {
   }
 
   editar(id: number) {
-    this.router.navigate(['/conferencia/editar', id]);
+    this.router.navigate(['/conferencias/editar', id]);
   }
 }

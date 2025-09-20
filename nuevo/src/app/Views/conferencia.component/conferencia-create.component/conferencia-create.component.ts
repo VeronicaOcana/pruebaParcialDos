@@ -3,7 +3,7 @@ import { Router } from '@angular/router';
 import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 import { IConferencia } from '../../../Interface/iconferencia.interface';
-
+import { ConferenciaService } from '../../../service/conferencia.service';
 
 @Component({
   selector: 'app-conferencia-create',
@@ -13,20 +13,28 @@ import { IConferencia } from '../../../Interface/iconferencia.interface';
   styleUrl: './conferencia-create.component.css'
 })
 export class ConferenciaCreateComponent {
-  asistente: IConferencia = {
-    conferencia_Id: 0,
-    nombre: '',
-    fecha: '',
-    ubicacion: '',
-    descripcion: ''
-  };
+  // String temporal para el input de fecha
+  fechaString: string = '';
 
-  constructor(private asistenteService: AsistenteService, private router: Router) {}
+ conferencia: IConferencia = {
+  conferencia_Id: 0,
+  nombre: '',
+  fecha: new Date(),
+  ubicacion: '',
+  dscripcion: '' // ✅ nombre correcto
+};
+
+
+  constructor(
+    private conferenciaService: ConferenciaService,
+    private router: Router
+  ) {}
 
   guardar() {
-    this.asistenteService.addAsistente(this.asistente).subscribe(() => {
-      this.router.navigate(['/asistentes']);
-    });
-  }
+  this.conferencia.fecha = new Date(this.fechaString);
+  this.conferenciaService.addConferencia(this.conferencia).subscribe(() => {
+    this.router.navigate(['/conferencias']);
+  });
+}
 
 }

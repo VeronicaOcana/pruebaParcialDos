@@ -1,58 +1,62 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\",
+  "WorkspaceRootPath": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|d:\\escritorio\\veroevaluacion\\web\\login\\backend\\data\\logindbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|solutionrelative:data\\logindbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|d:\\escritorio\\veroevaluacion\\web\\login\\backend\\models\\conferencias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|c:\\users\\sevilla\\desktop\\verito\\pruebaparcialdos\\backend\\models\\conferencias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|solutionrelative:models\\conferencias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|d:\\escritorio\\veroevaluacion\\web\\login\\backend\\models\\asistentes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|c:\\users\\sevilla\\desktop\\verito\\pruebaparcialdos\\backend\\models\\asistentes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|solutionrelative:models\\asistentes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Migrations\\20250919194116_migra1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250919194116_migra1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Migrations\\20250920012240_mi1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250920012240_mi1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|d:\\escritorio\\veroevaluacion\\web\\login\\backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|c:\\users\\sevilla\\desktop\\verito\\pruebaparcialdos\\backend\\data\\logindbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|solutionrelative:data\\logindbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|c:\\users\\sevilla\\desktop\\verito\\pruebaparcialdos\\backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|d:\\escritorio\\veroevaluacion\\web\\login\\backend\\controllers\\registroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|c:\\users\\sevilla\\desktop\\verito\\pruebaparcialdos\\backend\\controllers\\registroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|solutionrelative:controllers\\registroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|d:\\escritorio\\veroevaluacion\\web\\login\\backend\\controllers\\conferenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|c:\\users\\sevilla\\desktop\\verito\\pruebaparcialdos\\backend\\controllers\\conferenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|solutionrelative:controllers\\conferenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|d:\\escritorio\\veroevaluacion\\web\\login\\backend\\controllers\\asistentescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|c:\\users\\sevilla\\desktop\\verito\\pruebaparcialdos\\backend\\controllers\\asistentescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|solutionrelative:controllers\\asistentescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|d:\\escritorio\\veroevaluacion\\web\\login\\backend\\models\\registros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|c:\\users\\sevilla\\desktop\\verito\\pruebaparcialdos\\backend\\models\\registros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|solutionrelative:models\\registros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|d:\\escritorio\\veroevaluacion\\web\\login\\backend\\models\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|c:\\users\\sevilla\\desktop\\verito\\pruebaparcialdos\\backend\\models\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|solutionrelative:models\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|d:\\escritorio\\veroevaluacion\\web\\login\\backend\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|c:\\users\\sevilla\\desktop\\verito\\pruebaparcialdos\\backend\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|solutionrelative:controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|d:\\escritorio\\veroevaluacion\\web\\login\\backend\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|c:\\users\\sevilla\\desktop\\verito\\pruebaparcialdos\\backend\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|solutionrelative:models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|d:\\escritorio\\veroevaluacion\\web\\login\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|c:\\users\\sevilla\\desktop\\verito\\pruebaparcialdos\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|c:\\users\\sevilla\\desktop\\verito\\pruebaparcialdos\\backend\\migrations\\20250919194116_migra1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BD96457-26F2-4571-8538-658317E450FA}|backend.csproj|solutionrelative:migrations\\20250919194116_migra1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -78,50 +82,60 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20250920012240_mi1.cs",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Migrations\\20250920012240_mi1.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250920012240_mi1.cs",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Migrations\\20250920012240_mi1.cs",
+              "RelativeToolTip": "Migrations\\20250920012240_mi1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:22:40.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 6,
               "Title": "ConferenciaController.cs",
-              "DocumentMoniker": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Controllers\\ConferenciaController.cs",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Controllers\\ConferenciaController.cs",
               "RelativeDocumentMoniker": "Controllers\\ConferenciaController.cs",
-              "ToolTip": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Controllers\\ConferenciaController.cs",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Controllers\\ConferenciaController.cs",
               "RelativeToolTip": "Controllers\\ConferenciaController.cs",
               "ViewState": "AgIAAFMAAAAAAAAAAAAcwF8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-19T19:13:17.03Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-19T19:13:17.03Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "AsistentesController.cs",
-              "DocumentMoniker": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Controllers\\AsistentesController.cs",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Controllers\\AsistentesController.cs",
               "RelativeDocumentMoniker": "Controllers\\AsistentesController.cs",
-              "ToolTip": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Controllers\\AsistentesController.cs",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Controllers\\AsistentesController.cs",
               "RelativeToolTip": "Controllers\\AsistentesController.cs",
               "ViewState": "AgIAADsAAAAAAAAAAAAewEcAAABjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-19T19:07:39.772Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-19T19:07:39.772Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "Registros.cs",
-              "DocumentMoniker": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Models\\Registros.cs",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Models\\Registros.cs",
               "RelativeDocumentMoniker": "Models\\Registros.cs",
-              "ToolTip": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Models\\Registros.cs",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Models\\Registros.cs",
               "RelativeToolTip": "Models\\Registros.cs",
               "ViewState": "AgIAAAEAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-19T18:42:40.587Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-19T18:42:40.587Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Asistentes.cs",
-              "DocumentMoniker": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Models\\Asistentes.cs",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Models\\Asistentes.cs",
               "RelativeDocumentMoniker": "Models\\Asistentes.cs",
-              "ToolTip": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Models\\Asistentes.cs",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Models\\Asistentes.cs",
               "RelativeToolTip": "Models\\Asistentes.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -130,26 +144,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Conferencias.cs",
-              "DocumentMoniker": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Models\\Conferencias.cs",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Models\\Conferencias.cs",
               "RelativeDocumentMoniker": "Models\\Conferencias.cs",
-              "ToolTip": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Models\\Conferencias.cs",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Models\\Conferencias.cs",
               "RelativeToolTip": "Models\\Conferencias.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-19T18:18:10.831Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "LoginDbContext.cs",
-              "DocumentMoniker": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Data\\LoginDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Data\\LoginDbContext.cs",
               "RelativeDocumentMoniker": "Data\\LoginDbContext.cs",
-              "ToolTip": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Data\\LoginDbContext.cs",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Data\\LoginDbContext.cs",
               "RelativeToolTip": "Data\\LoginDbContext.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAA1wBAAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-09T00:00:02.95Z",
               "EditorCaption": ""
@@ -158,35 +172,33 @@
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "RegistrosController.cs",
-              "DocumentMoniker": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Controllers\\RegistrosController.cs",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Controllers\\RegistrosController.cs",
               "RelativeDocumentMoniker": "Controllers\\RegistrosController.cs",
-              "ToolTip": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Controllers\\RegistrosController.cs",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Controllers\\RegistrosController.cs",
               "RelativeToolTip": "Controllers\\RegistrosController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-19T19:22:46.398Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-19T19:22:46.398Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 13,
               "Title": "20250919194116_migra1.cs",
-              "DocumentMoniker": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Migrations\\20250919194116_migra1.cs",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Migrations\\20250919194116_migra1.cs",
               "RelativeDocumentMoniker": "Migrations\\20250919194116_migra1.cs",
-              "ToolTip": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Migrations\\20250919194116_migra1.cs",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Migrations\\20250919194116_migra1.cs",
               "RelativeToolTip": "Migrations\\20250919194116_migra1.cs",
               "ViewState": "AgIAACMAAAAAAAAAAAAkwC4AAABRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-19T19:41:16.298Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-19T19:41:16.298Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
               "Title": "loginViewModel.cs",
-              "DocumentMoniker": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Models\\ViewModels\\loginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Models\\ViewModels\\loginViewModel.cs",
               "RelativeDocumentMoniker": "Models\\ViewModels\\loginViewModel.cs",
-              "ToolTip": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Models\\ViewModels\\loginViewModel.cs",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Models\\ViewModels\\loginViewModel.cs",
               "RelativeToolTip": "Models\\ViewModels\\loginViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -196,9 +208,9 @@
               "$type": "Document",
               "DocumentIndex": 10,
               "Title": "UsuariosController.cs",
-              "DocumentMoniker": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Controllers\\UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Controllers\\UsuariosController.cs",
               "RelativeDocumentMoniker": "Controllers\\UsuariosController.cs",
-              "ToolTip": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Controllers\\UsuariosController.cs",
               "RelativeToolTip": "Controllers\\UsuariosController.cs",
               "ViewState": "AgIAAFIAAAAAAAAAAAAAAFgAAABXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -208,22 +220,21 @@
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\appsettings.json",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\appsettings.json",
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-09T00:07:13.873Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-09T00:07:13.873Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
               "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Program.cs",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Program.cs",
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -233,14 +244,13 @@
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "Usuarios.cs",
-              "DocumentMoniker": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Models\\Usuarios.cs",
+              "DocumentMoniker": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Models\\Usuarios.cs",
               "RelativeDocumentMoniker": "Models\\Usuarios.cs",
-              "ToolTip": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\Models\\Usuarios.cs",
+              "ToolTip": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\Models\\Usuarios.cs",
               "RelativeToolTip": "Models\\Usuarios.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-08T23:57:48.248Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-08T23:57:48.248Z"
             }
           ]
         },
@@ -248,10 +258,6 @@
           "DockedWidth": 620,
           "SelectedChildIndex": -1,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
@@ -262,7 +268,7 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
             }
           ]
         },

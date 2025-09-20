@@ -1,1 +1,8 @@
-<p>conferencia-create.component works!</p>
+<h2>Crear Conferencia</h2>
+<form (ngSubmit)="guardar()">
+  <input [(ngModel)]="conferencia.nombre" name="nombre" placeholder="Nombre" required>
+  <input [(ngModel)]="fechaString" name="fecha" type="date" required>
+  <input [(ngModel)]="conferencia.ubicacion" name="ubicacion" placeholder="Ubicacion" required>
+  <input [(ngModel)]="conferencia.dscripcion" name="dscripcion" placeholder="Descripción" required>
+  <button type="submit">Guardar</button>
+</form>

@@ -7,7 +7,7 @@ import { IConferencia } from '../Interface/iconferencia.interface';
   providedIn: 'root'
 })
 export class ConferenciaService {
-  private apiUrl = 'https://localhost:7194/api/Conferencias'; 
+  private apiUrl = 'https://localhost:7194/api/Conferencia'; 
 
   constructor(private http: HttpClient) {}
 

@@ -3,5 +3,5 @@ export interface IConferencia {
   nombre: string;
   fecha: Date;
   ubicacion: string;
-  decripcion: string;
+  dscripcion: string;
 }

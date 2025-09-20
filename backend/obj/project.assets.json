@@ -6691,23 +6691,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\ferna\\.nuget\\packages\\": {},
+    "C:\\Users\\SEVILLA\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\backend.csproj",
+      "projectUniqueName": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\backend.csproj",
       "projectName": "backend",
-      "projectPath": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\backend.csproj",
-      "packagesPath": "C:\\Users\\ferna\\.nuget\\packages\\",
-      "outputPath": "D:\\Escritorio\\veroevaluacion\\web\\login\\backend\\obj\\",
+      "projectPath": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\backend.csproj",
+      "packagesPath": "C:\\Users\\SEVILLA\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\SEVILLA\\Desktop\\verito\\pruebaParcialDos\\backend\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\ferna\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\SEVILLA\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
