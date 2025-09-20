@@ -1,0 +1,40 @@
+<div class="container mt-4">
+  <h3>Reporte de Registros</h3>
+
+  <button class="btn btn-primary mb-3" (click)="exportarPDF()" [disabled]="cargando">
+    <i class="fas fa-file-pdf"></i> Exportar PDF
+  </button>
+
+  <div *ngIf="cargando" class="text-center">
+    <div class="spinner-border" role="status"><span class="visually-hidden">Cargando...</span></div>
+  </div>
+
+  <div *ngIf="error" class="alert alert-danger">{{ error }}</div>
+
+  <table *ngIf="!cargando && !error && registros.length" class="table table-striped">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Asistente</th>
+        <th>Conferencia</th>
+        <th>Fecha Conferencia</th>
+        <th>Ubicación</th>
+        <th>Descripción</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let reg of registros">
+        <td>{{ reg.registros_Id }}</td>
+        <td>{{ reg.iAsistentes?.nombre }} {{ reg.iAsistentes?.apellido }}</td>
+        <td>{{ reg.iConferencias?.nombre }}</td>
+        <td>{{ reg.iConferencias?.fecha | date: 'shortDate' }}</td>
+        <td>{{ reg.iConferencias?.ubicacion }}</td>
+        <td>{{ reg.iConferencias?.dscripcion }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div *ngIf="!cargando && !error && registros.length === 0" class="alert alert-info">
+    No hay registros para mostrar.
+  </div>
+</div>

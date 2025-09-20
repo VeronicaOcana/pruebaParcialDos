@@ -20,11 +20,14 @@ namespace backend.Controllers
         [HttpGet]
         public async Task<ActionResult<IEnumerable<Registros>>> GetRegistros()
         {
-            return await _context.Registros
+            var registros = await _context.Registros
                 .Include(p => p.IAsistentes)
                 .Include(p => p.IConferencias)
                 .ToListAsync();
+
+            return Ok(registros); // ✅ Aquí sí devuelves correctamente la lista
         }
+
 
         // GET: api/Registros/5
         [HttpGet("{id}")]

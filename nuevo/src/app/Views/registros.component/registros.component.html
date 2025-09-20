@@ -1,0 +1,24 @@
+<h2>Registrar Registro</h2>
+<form [formGroup]="registroForm" (ngSubmit)="guardarRegistros()">
+  <div>
+    <label for="asistente_Id">Asistene:</label>
+    <select formControlName="asistente_Id" required>
+      <option value="" disabled selected>Seleccione un asistente</option>
+      <option *ngFor="let asistente of asistentes" [value]="asistente.asistente_Id">
+        {{ asistente.nombre }} {{ asistente.apellido }}
+      </option>
+    </select>
+  </div>
+
+  <div>
+    <label for="conferencia_Id">Conferencia:</label>
+    <select formControlName="conferencia_Id" required>
+      <option value="" disabled selected>Seleccione una cofnerencia</option>
+      <option *ngFor="let conferencia of conferencias" [value]="conferencia.conferencia_Id">
+        {{ conferencia.nombre }}
+      </option>
+    </select>
+  </div>
+
+  <button type="submit" [disabled]="registroForm.invalid">Guardar</button>
+</form>

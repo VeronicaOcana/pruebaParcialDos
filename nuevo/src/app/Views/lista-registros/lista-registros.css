@@ -1,0 +1,212 @@
+/* src/app/Views/lista-prestamos/lista-prestamos.component.css */
+
+/* Estilos generales */
+.container {
+    max-width: 1200px;
+  }
+  
+  /* Estilos de la tabla */
+  .table th {
+    border-top: none;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+  
+  .table td {
+    vertical-align: middle;
+  }
+  
+  .table-hover tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.1);
+  }
+  
+  /* Estilos de los botones */
+  .btn-group .btn {
+    margin-right: 2px;
+  }
+  
+  .btn:hover {
+    transform: translateY(-1px);
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+  }
+  
+  /* Estilos de las tarjetas */
+  .card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .card-header {
+    border-radius: 12px 12px 0 0 !important;
+    border-bottom: none;
+    padding: 1.25rem;
+  }
+  
+  .card-body {
+    padding: 1.5rem;
+  }
+  
+  /* Estilos de las tarjetas de estadísticas */
+  .card.bg-primary,
+  .card.bg-success,
+  .card.bg-warning,
+  .card.bg-info {
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+  }
+  
+  .card.bg-primary:hover,
+  .card.bg-success:hover,
+  .card.bg-warning:hover,
+  .card.bg-info:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .card.bg-primary .card-body h3,
+  .card.bg-success .card-body h3,
+  .card.bg-warning .card-body h3,
+  .card.bg-info .card-body h3 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Estilos de los badges */
+  .badge {
+    font-size: 0.75rem;
+    padding: 0.375rem 0.75rem;
+    border-radius: 6px;
+    font-weight: 500;
+  }
+  
+  /* Spinner de carga */
+  .spinner-border {
+    width: 3rem;
+    height: 3rem;
+  }
+  
+  /* Alertas */
+  .alert {
+    border-radius: 8px;
+    border: none;
+    padding: 1rem 1.25rem;
+  }
+  
+  .alert-danger {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: #721c24;
+  }
+  
+  /* Mensaje vacío */
+  .text-center.py-4 {
+    padding: 3rem 1.5rem !important;
+  }
+  
+  .text-center.py-4 i {
+    color: #6c757d;
+    margin-bottom: 1rem;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .btn-group .btn {
+      margin-bottom: 2px;
+      margin-right: 0;
+    }
+    
+    .table-responsive {
+      font-size: 0.875rem;
+    }
+    
+    .card.bg-primary .card-body h3,
+    .card.bg-success .card-body h3,
+    .card.bg-warning .card-body h3,
+    .card.bg-info .card-body h3 {
+      font-size: 1.8rem;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .container {
+      padding: 0 10px;
+    }
+    
+    .card-body {
+      padding: 1rem;
+    }
+    
+    .card-header {
+      padding: 1rem;
+    }
+    
+    .card-header h4 {
+      font-size: 1.25rem;
+    }
+  }
+  
+  /* Animaciones */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .card {
+    animation: fadeIn 0.5s ease-out;
+  }
+  
+  /* Estilos para los iconos */
+  .fas {
+    width: 16px;
+    text-align: center;
+  }
+  
+  /* Hover effects para las filas de la tabla */
+  tbody tr {
+    transition: all 0.2s ease;
+  }
+  
+  tbody tr:hover {
+    transform: scale(1.01);
+  }
+  
+  /* Estilos para texto pequeño */
+  .text-muted {
+    font-size: 0.875rem;
+  }
+  
+  /* Mejora visual para el estado activo/inactivo */
+  .badge.bg-success {
+    background-color: #28a745 !important;
+  }
+  
+  .badge.bg-danger {
+    background-color: #dc3545 !important;
+  }
+  
+  .badge.bg-warning {
+    background-color: #ffc107 !important;
+    color: #212529 !important;
+  }
+  
+  .badge.bg-info {
+    background-color: #17a2b8 !important;
+  }

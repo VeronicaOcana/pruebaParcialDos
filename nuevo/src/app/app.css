@@ -1,0 +1,29 @@
+.navbar-brand {
+    font-weight: bold;
+  }
+  
+  .nav-link.active {
+    font-weight: bold;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+  }
+  
+  .container-fluid {
+    padding: 0 15px;
+  }
+  
+  /* Estilos responsivos */
+  @media (max-width: 768px) {
+    .navbar-nav {
+      margin-top: 10px;
+    }
+    
+    .nav-item {
+      margin-bottom: 5px;
+    }
+  }
+  
+  /* Para quitar el margen superior en login */
+  .mt-3 {
+    margin-top: 1rem !important;
+  }
